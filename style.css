@@ -95,7 +95,7 @@ footer a {
 }
 
 footer a:hover {
-    color: #EFA66F;
+    font-weight: bold;
 }
 
 
@@ -120,7 +120,6 @@ nav a{
 }
 
 nav a:hover {
-  color:#EFA66F;
   text-decoration:none;
   font-weight: bold;
 }
@@ -139,7 +138,7 @@ nav li{
   margin: 10px 50px;
 }
 
-nav a[aria-current="page"] {                /*need amend*/
+nav a[aria-current="page"] {               
     color: white;
     background-color: #b23c02ca;
     font-weight: bold;
