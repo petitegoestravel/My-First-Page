@@ -5,7 +5,7 @@ body {
     background-color: #FFF5E9;
     color: #302923;
     padding: 20px;
-    margin: 10 auto;
+    margin: 10px auto;
     max-width: 1200px;
     display: flex;
     flex-direction: column;
@@ -139,8 +139,10 @@ nav li{
   margin: 10px 50px;
 }
 
-nav a[aria-current="page"] {
-    color: #f5c39c;
+nav a[aria-current="page"] {                /*need amend*/
+    color: white;
+    background-color: #ca7e59;
+    font-weight: bold;
 }
 
 
@@ -152,7 +154,7 @@ nav a[aria-current="page"] {
     position: absolute;
     top: -100px;
     left: 20px;
-    background-color: #713B2D;
+    background-color: #B94F35;
     color: #FFFFFF;
     padding: 8px 10px;
     z-index: 1000;
@@ -171,7 +173,7 @@ nav a[aria-current="page"] {
 ===================================== */
 a {
   color: #52634A;
-  text-decoration: none;            /*confuse*/
+  text-decoration: none;
 }
 
 
@@ -307,8 +309,7 @@ a:focus-visible {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .country-gallery,
-    .wishlist-gallery {
+    .country-gallery {
         grid-template-columns: 1fr;
     }
 
@@ -318,6 +319,10 @@ a:focus-visible {
 
     main {
         padding: 18px;
+    }
+
+    .wishlist-gallery img {
+    width: 80%;
     }
 
 }
